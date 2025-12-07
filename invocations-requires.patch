@@ -1,0 +1,13 @@
+--- invocations-2.6.1/setup.py.orig	2022-06-26 22:37:07.000000000 +0200
++++ invocations-2.6.1/setup.py	2025-12-06 10:45:00.457255009 +0100
+@@ -19,8 +19,8 @@ requirements = [
+     "blessings>=1.6",
+     "enum34>=1.1,<2; python_version < '3'",
+     "releases>=1.6",
+-    "semantic_version>=2.4,<2.7",
+-    "tabulate==0.7.5",
++    "semantic_version>=2.4",
++    "tabulate>=0.7.5",
+     "tqdm>=4.8.1",
+     "twine>=1.15",
+     "wheel>=0.24.0",
